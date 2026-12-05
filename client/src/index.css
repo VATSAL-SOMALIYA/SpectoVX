@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #080b18;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Ambient futuristic background mesh */
+.webmorph-bg {
+  background-color: #080b18;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(139, 92, 246, 0.16), transparent 38%),
+    radial-gradient(circle at 86% 10%, rgba(34, 211, 238, 0.12), transparent 34%),
+    radial-gradient(circle at 50% 88%, rgba(59, 130, 246, 0.1), transparent 42%);
+}
+
+/* Premium Glassmorphism Cards */
+.glass-card {
+  background: linear-gradient(145deg, rgba(23, 29, 53, 0.78), rgba(16, 21, 43, 0.88));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px -10px rgba(2, 6, 23, 0.75);
+}
+
+.glass-card-highlight {
+  background: linear-gradient(145deg, rgba(29, 36, 68, 0.88), rgba(16, 21, 43, 0.94));
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.42);
+  box-shadow:
+    0 0 32px -10px rgba(139, 92, 246, 0.4),
+    0 12px 32px -12px rgba(2, 6, 23, 0.85);
+}
+
+.glass-input {
+  background: rgba(16, 21, 43, 0.82);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+}
+
+.glass-input:focus-within {
+  border-color: rgba(34, 211, 238, 0.65);
+  box-shadow: 0 0 28px -8px rgba(34, 211, 238, 0.4);
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(8, 11, 24, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.55);
+}
